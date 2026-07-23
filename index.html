@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NF Academy - Petunjuk Teknis Presentasi PPIDK</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">NF</span>
+        <span class="logo-text">ACADEMY</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <a href="#pendahuluan" class="nav-link active">Pendahuluan</a>
+        <a href="#ketentuan" class="nav-link">Ketentuan</a>
+        <a href="#panduan-peran" class="nav-link">Panduan Peran</a>
+        <a href="#alur" class="nav-link">Alur Presentasi</a>
+        <a href="#checklist" class="nav-link">Checklist Sesi</a>
+        <a href="#faq" class="nav-link">FAQ & Kontak</a>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" id="searchBtn" title="Cari" aria-label="Cari">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <a href="#checklist" class="nav-icon-btn" id="checklistBtn" title="Checklist" aria-label="Checklist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </a>
+        <button class="nav-icon-btn" id="printBtn" title="Cetak PDF" aria-label="Cetak PDF">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+        <button class="nav-icon-btn" id="adminBtn" title="Admin Nufia" aria-label="Admin Nufia">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <label class="theme-toggle" title="Mode Gelap/Terang">
+          <input type="checkbox" id="themeCheckbox" />
+          <span class="theme-slider">
+            <svg class="sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <svg class="moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+        </label>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="searchModal">
+    <div class="search-overlay" id="searchOverlay"></div>
+    <div class="search-panel">
+      <div class="search-header">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" class="search-input" id="searchInput" placeholder="Cari sesuatu..." autofocus />
+        <button class="search-close" id="searchClose">&times;</button>
+      </div>
+      <div class="search-results" id="searchResults">
+        <div class="search-hint">Ketik kata kunci untuk mencari konten...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero / Pendahuluan -->
+  <section class="hero" id="pendahuluan">
+    <div class="container">
+      <div class="hero-badge">Program SIB Mandiri Berdampak</div>
+      <h1 class="hero-title">Petunjuk Teknis <span class="highlight">Presentasi PPIDK</span></h1>
+      <p class="hero-subtitle">SIB Mandiri &mdash; Program Praktik Proyek Industri &amp; Dunia Kerja</p>
+      <div class="hero-cards">
+        <div class="hero-card reveal">
+          <div class="hero-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Durasi Presentasi</h3>
+          <p>Maks <strong>60 Menit</strong> per sesi</p>
+        </div>
+        <div class="hero-card reveal">
+          <div class="hero-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5-7-5"/><rect x="1" y="5" width="22" height="14" rx="2" ry="2"/></svg>
+          </div>
+          <h3>Kamera</h3>
+          <p>Wajib <strong>On-Cam</strong></p>
+        </div>
+        <div class="hero-card reveal">
+          <div class="hero-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Pakaian</h3>
+          <p><strong>Rapi &amp; Bersepatu</strong></p>
+        </div>
+        <div class="hero-card reveal">
+          <div class="hero-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5.5 15.5 12 22 18.5 15.5"/><path d="M12 2v13"/><path d="M5.5 9H18.5"/></svg>
+          </div>
+          <h3>Aset</h3>
+          <p><strong>Google Drive</strong></p>
+        </div>
+      </div>
+      <div class="hero-fields">
+        <span class="field-tag">Digital Marketing</span>
+        <span class="field-tag">Fullstack Web Developer</span>
+        <span class="field-tag">Codeless Data Science</span>
+        <span class="field-tag">AI for Business</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Ketentuan -->
+  <section class="section reveal" id="ketentuan">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Ketentuan</div>
+        <h2 class="section-title">Ketentuan <span class="highlight">Presentasi PPIDK</span></h2>
+        <p class="section-desc">Panduan lengkap pelaksanaan presentasi Praktik Proyek Industri &amp; Dunia Kerja</p>
+      </div>
+      <div class="ketentuan-intro">
+        <p><strong>PPIDK (Praktik Proyek Industri &amp; Dunia Kerja)</strong> adalah program SIB Mandiri yang berlangsung selama <strong>2 bulan</strong>. Presentasi ini bertujuan untuk menampilkan hasil proyek yang telah dikerjakan di hadapan perwakilan mitra industri sebagai bentuk pertanggungjawaban dan evaluasi.</p>
+      </div>
+      <div class="ketentuan-grid">
+        <div class="ketentuan-item reveal">
+          <div class="ketentuan-number">01</div>
+          <h3>Kehadiran &amp; Keterlambatan</h3>
+          <ul>
+            <li>Peserta wajib hadir 15 menit sebelum sesi dimulai</li>
+            <li>Keterlambatan &gt;15 menit tanpa konfirmasi = sesi ditunda ke jadwal berikutnya</li>
+            <li>Pastikan koneksi internet stabil sebelum bergabung</li>
+          </ul>
+        </div>
+        <div class="ketentuan-item reveal">
+          <div class="ketentuan-number">02</div>
+          <h3>Durasi &amp; Alur Presentasi</h3>
+          <ul>
+            <li>Total durasi maksimal 60 menit per sesi</li>
+            <li>Alur: Pembukaan &rarr; Pemaparan &rarr; Tanya Jawab &rarr; Penutupan</li>
+            <li>Pembagian waktu akan diatur oleh moderator</li>
+          </ul>
+        </div>
+        <div class="ketentuan-item reveal">
+          <div class="ketentuan-number">03</div>
+          <h3>Mentor / Penguji</h3>
+          <ul>
+            <li>Mentor bertindak sebagai penguji dan fasilitator</li>
+            <li>Setiap sesi akan dihadiri minimal 1 mentor</li>
+            <li>Mentor berhak memberikan feedback dan penilaian</li>
+          </ul>
+        </div>
+        <div class="ketentuan-item reveal">
+          <div class="ketentuan-number">04</div>
+          <h3>Penjadwalan Presentasi</h3>
+          <ul>
+            <li>Jadwal ditentukan oleh Admin Support berdasarkan ketersediaan mentor</li>
+            <li>Perubahan jadwal wajib konfirmasi H-1</li>
+            <li>Link Zoom akan dikirim H-1 sebelum sesi</li>
+          </ul>
+        </div>
+        <div class="ketentuan-item reveal">
+          <div class="ketentuan-number">05</div>
+          <h3>Dokumentasi &amp; Rekaman</h3>
+          <ul>
+            <li>Sesi presentasi wajib direkam (screen + audio)</li>
+            <li>Foto dokumentasi tangkapan layar saat sesi berlangsung</li>
+            <li>Hasil rekaman diupload ke Google Drive yang ditentukan</li>
+          </ul>
+        </div>
+        <div class="ketentuan-item reveal">
+          <div class="ketentuan-number">06</div>
+          <h3>Perangkat &amp; Koneksi</h3>
+          <ul>
+            <li>Wajib menggunakan laptop/PC dengan kamera dan mikrofon berfungsi</li>
+            <li>Koneksi internet stabil minimal 5 Mbps</li>
+            <li>Cadangan koneksi (mobile hotspot) disarankan</li>
+          </ul>
+        </div>
+        <div class="ketentuan-item reveal">
+          <div class="ketentuan-number">07</div>
+          <h3>Tata Cara Berpakaian</h3>
+          <ul>
+            <li>Berpakaian rapi dan sopan (kemeja/campus shirt)</li>
+            <li>Wajib bersepatu dan berpenampilan profesional</li>
+            <li>Hindari pakaian yang terlalu santai (kaos oblong, sandal)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Panduan Peran -->
+  <section class="section section-alt reveal" id="panduan-peran">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Panduan Peran</div>
+        <h2 class="section-title">Panduan <span class="highlight">Peran</span></h2>
+        <p class="section-desc">Ketentuan dan tanggung jawab masing-masing peran dalam sesi presentasi</p>
+      </div>
+      <div class="tabs" id="roleTabs">
+        <button class="tab-btn active" data-tab="peserta">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Peserta / Kelompok
+        </button>
+        <button class="tab-btn" data-tab="mentor">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          Mentor / Penguji
+        </button>
+        <button class="tab-btn" data-tab="admin">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Admin Support
+        </button>
+      </div>
+      <div class="tab-content">
+        <!-- Peserta -->
+        <div class="tab-panel active" id="tab-peserta">
+          <div class="role-grid">
+            <div class="role-card">
+              <div class="role-card-header">
+                <div class="role-icon blue">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                <h3>Persiapan Sebelum Presentasi</h3>
+              </div>
+              <ul>
+                <li>Menyiapkan materi presentasi (slide, demo, dokumentasi)</li>
+                <li>Melakukan uji coba perangkat &amp; koneksi minimal H-1</li>
+                <li>Membagikan link Zoom yang sudah diterima ke seluruh anggota kelompok</li>
+                <li>Menyiapkan backup materi (Google Drive / lokal)</li>
+              </ul>
+            </div>
+            <div class="role-card">
+              <div class="role-card-header">
+                <div class="role-icon green">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <h3>Saat Presentasi Berlangsung</h3>
+              </div>
+              <ul>
+                <li>Wajib on-cam selama sesi berlangsung</li>
+                <li>Menggunakan background netral atau virtual background yang rapi</li>
+                <li>Mematikan mikrofon saat tidak berbicara</li>
+                <li>Menyapa dan memperkenalkan diri di awal sesi</li>
+                <li>Menjawab pertanyaan dengan jelas dan lugas</li>
+                <li>Mencatat feedback dari mentor untuk perbaikan</li>
+              </ul>
+            </div>
+            <div class="role-card">
+              <div class="role-card-header">
+                <div class="role-icon orange">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </div>
+                <h3>Setelah Presentasi</h3>
+              </div>
+              <ul>
+                <li>Mengupload materi dan link rekaman ke Google Drive</li>
+                <li>Melakukan dokumentasi foto tangkapan layar bersama mentor</li>
+                <li>Mengirimkan laporan akhir sesuai template yang ditentukan</li>
+                <li>Menindaklanjuti feedback yang diberikan mentor</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- Mentor -->
+        <div class="tab-panel" id="tab-mentor">
+          <div class="role-grid">
+            <div class="role-card">
+              <div class="role-card-header">
+                <div class="role-icon purple">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                </div>
+                <h3>Tugas Mentor</h3>
+              </div>
+              <ul>
+                <li>Menjadi penguji dan fasilitator sesi presentasi</li>
+                <li>Memberikan penilaian objektif berdasarkan rubrik yang ditentukan</li>
+                <li>Memberikan feedback konstruktif kepada peserta</li>
+                <li>Mengisi form penilaian setelah sesi berakhir</li>
+              </ul>
+            </div>
+            <div class="role-card">
+              <div class="role-card-header">
+                <div class="role-icon blue">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <h3>Durasi &amp; Waktu</h3>
+              </div>
+              <ul>
+                <li>Hadir tepat waktu sesuai jadwal yang ditentukan</li>
+                <li>Mengatur waktu presentasi agar sesuai alokasi (max 60 menit)</li>
+                <li>Memberikan waktu tanya jawab yang proporsional</li>
+              </ul>
+            </div>
+            <div class="role-card">
+              <div class="role-card-header">
+                <div class="role-icon green">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                </div>
+                <h3>Dokumentasi</h3>
+              </div>
+              <ul>
+                <li>Memastikan sesi direkam dengan baik</li>
+                <li>Bersedia berfoto bersama peserta untuk dokumentasi</li>
+                <li>Mengkonfirmasi hasil rekaman sudah tersimpan</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- Admin -->
+        <div class="tab-panel" id="tab-admin">
+          <div class="role-grid">
+            <div class="role-card">
+              <div class="role-card-header">
+                <div class="role-icon orange">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                </div>
+                <h3>Persiapan Sesi</h3>
+              </div>
+              <ul>
+                <li>Membuat dan mengirimkan link Zoom H-1 sebelum sesi</li>
+                <li>Memastikan mentor dan peserta mendapatkan informasi jadwal</li>
+                <li>Menyiapkan ruang Zoom (waiting room, pengaturan)</li>
+                <li>Mengecek kesiapan perangkat dan koneksi</li>
+              </ul>
+            </div>
+            <div class="role-card">
+              <div class="role-card-header">
+                <div class="role-icon blue">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <h3>Saat Sesi Berlangsung</h3>
+              </div>
+              <ul>
+                <li>Menjadi host/moderator sesi Zoom</li>
+                <li>Membantu teknis jika ada kendala (screen share, audio)</li>
+                <li>Mengatur waiting room dan mengizinkan masuk peserta</li>
+                <li>Merekam sesi presentasi (local + cloud)</li>
+              </ul>
+            </div>
+            <div class="role-card">
+              <div class="role-card-header">
+                <div class="role-icon green">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                </div>
+                <h3>Setelah Sesi</h3>
+              </div>
+              <ul>
+                <li>Menyimpan dan mengupload rekaman ke Google Drive</li>
+                <li>Mengirimkan link rekaman ke mentor dan peserta</li>
+                <li>Mengelola folder dokumentasi per sesi</li>
+                <li>Melaporkan sesi yang sudah selesai ke koordinator</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Alur Presentasi -->
+  <section class="section reveal" id="alur">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Alur</div>
+        <h2 class="section-title">Alur <span class="highlight">Presentasi</span></h2>
+        <p class="section-desc">Tahapan lengkap pelaksanaan sesi presentasi PPIDK</p>
+      </div>
+      <div class="alur-timeline">
+        <div class="alur-item">
+          <div class="alur-marker">1</div>
+          <div class="alur-content">
+            <h3>Persiapan</h3>
+            <p>Peserta mempersiapkan materi, perangkat, dan koneksi. Admin memastikan link Zoom dan jadwal sudah dikonfirmasi. Mentor meninjau jadwal dan menyiapkan rubrik penilaian.</p>
+          </div>
+        </div>
+        <div class="alur-item">
+          <div class="alur-marker">2</div>
+          <div class="alur-content">
+            <h3>Pembukaan</h3>
+            <p>Admin membuka sesi Zoom, memperkenalkan mentor dan peserta. Peserta menyalakan kamera dan memperkenalkan diri secara bergantian.</p>
+          </div>
+        </div>
+        <div class="alur-item">
+          <div class="alur-marker">3</div>
+          <div class="alur-content">
+            <h3>Pemaparan Laporan</h3>
+            <p>Peserta melakukan presentasi hasil proyek melalui screen sharing. Menjelaskan latar belakang, proses pengerjaan, hasil, dan kendala yang dihadapi. Durasi maksimal 20-25 menit.</p>
+          </div>
+        </div>
+        <div class="alur-item">
+          <div class="alur-marker">4</div>
+          <div class="alur-content">
+            <h3>Sesi Tanya Jawab</h3>
+            <p>Mentor memberikan pertanyaan dan feedback terkait proyek. Peserta menjawab secara bergantian. Durasi sekitar 15-20 menit.</p>
+          </div>
+        </div>
+        <div class="alur-item">
+          <div class="alur-marker">5</div>
+          <div class="alur-content">
+            <h3>Penutupan</h3>
+            <p>Mentor menyampaikan kesimpulan dan saran perbaikan. Admin menginformasikan langkah selanjutnya dan menutup sesi.</p>
+          </div>
+        </div>
+        <div class="alur-item">
+          <div class="alur-marker">6</div>
+          <div class="alur-content">
+            <h3>Dokumentasi Foto</h3>
+            <p>Seluruh peserta, mentor, dan admin melakukan screenshot bersama sebagai dokumentasi resmi sesi presentasi.</p>
+          </div>
+        </div>
+        <div class="alur-item">
+          <div class="alur-marker">7</div>
+          <div class="alur-content">
+            <h3>Penilaian &amp; Upload</h3>
+            <p>Mentor mengisi form penilaian. Admin mengupload rekaman ke Google Drive. Peserta mengirimkan laporan akhir.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Checklist -->
+  <section class="section section-alt reveal" id="checklist">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Checklist</div>
+        <h2 class="section-title">Checklist <span class="highlight">Sesi</span></h2>
+        <p class="section-desc">Pastikan semua persiapan selesai sebelum sesi presentasi dimulai</p>
+      </div>
+
+      <div class="progress-container">
+        <div class="progress-info">
+          <span id="progressLabel">Progress: 0%</span>
+          <span id="progressCount">0 / 0</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill" style="width:0%"></div>
+        </div>
+      </div>
+
+      <div class="tabs" id="checklistTabs">
+        <button class="tab-btn active" data-checklist="peserta">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Peserta
+        </button>
+        <button class="tab-btn" data-checklist="mentor">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          Mentor
+        </button>
+        <button class="tab-btn" data-checklist="admin">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Admin
+        </button>
+      </div>
+
+      <div class="checklist-content">
+        <div class="checklist-panel active" id="checklist-peserta">
+          <h3 class="checklist-title">Checklist Persiapan Peserta</h3>
+          <div class="checklist-items" data-checklist="peserta">
+            <label class="check-item"><input type="checkbox" /> Materi presentasi (slide/demo) sudah siap</label>
+            <label class="check-item"><input type="checkbox" /> Perangkat (laptop, kamera, mikrofon) berfungsi</label>
+            <label class="check-item"><input type="checkbox" /> Koneksi internet stabil (&ge;5 Mbps)</label>
+            <label class="check-item"><input type="checkbox" /> Backup koneksi (mobile hotspot) siap</label>
+            <label class="check-item"><input type="checkbox" /> Pakaian rapi (kemeja/campus, bersepatu)</label>
+            <label class="check-item"><input type="checkbox" /> Background rapi / virtual background siap</label>
+            <label class="check-item"><input type="checkbox" /> Link Zoom sudah didapat dan dicoba</label>
+            <label class="check-item"><input type="checkbox" /> Materi sudah diupload ke Google Drive</label>
+            <label class="check-item"><input type="checkbox" /> Anggota kelompok sudah konfirmasi hadir</label>
+            <label class="check-item"><input type="checkbox" /> Hadir 15 menit sebelum sesi dimulai</label>
+          </div>
+        </div>
+        <div class="checklist-panel" id="checklist-mentor">
+          <h3 class="checklist-title">Checklist Persiapan Mentor</h3>
+          <div class="checklist-items" data-checklist="mentor">
+            <label class="check-item"><input type="checkbox" /> Jadwal presentasi sudah dikonfirmasi</label>
+            <label class="check-item"><input type="checkbox" /> Rubrik penilaian sudah disiapkan</label>
+            <label class="check-item"><input type="checkbox" /> Link Zoom sudah diterima dan dicoba</label>
+            <label class="check-item"><input type="checkbox" /> Perangkat dan koneksi siap</label>
+            <label class="check-item"><input type="checkbox" /> Materi proyek peserta sudah ditinjau</label>
+            <label class="check-item"><input type="checkbox" /> Pertanyaan untuk tanya jawab sudah disiapkan</label>
+            <label class="check-item"><input type="checkbox" /> Hadir tepat waktu sesuai jadwal</label>
+          </div>
+        </div>
+        <div class="checklist-panel" id="checklist-admin">
+          <h3 class="checklist-title">Checklist Persiapan Admin</h3>
+          <div class="checklist-items" data-checklist="admin">
+            <label class="check-item"><input type="checkbox" /> Link Zoom sudah dibuat dan dikirim H-1</label>
+            <label class="check-item"><input type="checkbox" /> Jadwal dikonfirmasi ke mentor dan peserta</label>
+            <label class="check-item"><input type="checkbox" /> Ruang Zoom sudah diatur (waiting room, dll)</label>
+            <label class="check-item"><input type="checkbox" /> Rekaman lokal dan cloud sudah diaktifkan</label>
+            <label class="check-item"><input type="checkbox" /> Google Drive folder sudah siap</label>
+            <label class="check-item"><input type="checkbox" /> Template dokumentasi sudah disiapkan</label>
+            <label class="check-item"><input type="checkbox" /> Perangkat dan koneksi admin siap</label>
+            <label class="check-item"><input type="checkbox" /> Backup host (co-host) sudah ditentukan</label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- FAQ & Kontak -->
+  <section class="section reveal" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">FAQ &amp; Kontak</div>
+        <h2 class="section-title">FAQ &amp; <span class="highlight">Kontak</span></h2>
+        <p class="section-desc">Pertanyaan umum seputar presentasi PPIDK</p>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-main">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Apakah presentasi bisa dijadwal ulang?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Ya, dengan ketentuan minimal konfirmasi H-1 sebelum jadwal. Jika mendadak, hubungi Admin Support segera.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Berapa lama durasi presentasi?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Maksimal 60 menit per sesi, terdiri dari pembukaan, pemaparan, tanya jawab, dan penutupan.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Apakah wajib on-cam?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Ya, seluruh peserta wajib menyalakan kamera selama sesi berlangsung sebagai bentuk profesionalisme.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Bagaimana jika ada kendala teknis saat presentasi?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Segera hubungi Admin Support melalui WhatsApp. Jika kendala tidak teratasi dalam 10 menit, sesi akan dijadwal ulang.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Kapan link Zoom dikirim?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Link Zoom akan dikirim H-1 sebelum jadwal presentasi melalui email/WhatsApp oleh Admin Support.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Apa yang harus dilakukan setelah presentasi selesai?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Upload materi ke Google Drive, kirimkan laporan akhir, dan tindaklanjuti feedback dari mentor.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-contact">
+          <div class="contact-card">
+            <div class="contact-avatar">N</div>
+            <h3>Admin Support</h3>
+            <p class="contact-name">Nufia</p>
+            <p class="contact-desc">Hubungi admin untuk pertanyaan seputar jadwal, teknis Zoom, atau kendala lainnya.</p>
+            <a href="https://wa.me/6281234567890" class="contact-btn" target="_blank" rel="noopener">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Hubungi via WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">NF</span>
+          <span class="logo-text">ACADEMY</span>
+          <p>Program SIB Mandiri - Praktik Proyek Industri &amp; Dunia Kerja</p>
+        </div>
+        <div class="footer-links">
+          <a href="#pendahuluan">Pendahuluan</a>
+          <a href="#ketentuan">Ketentuan</a>
+          <a href="#panduan-peran">Panduan Peran</a>
+          <a href="#alur">Alur Presentasi</a>
+          <a href="#checklist">Checklist Sesi</a>
+          <a href="#faq">FAQ & Kontak</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 NF ACADEMY. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" title="Kembali ke atas">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
